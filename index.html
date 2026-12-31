@@ -21,12 +21,26 @@
     <meta name="twitter:image" content="https://hhkwairanga.github.io/haruna/img/haruna-identification.jpg">
     <meta name="theme-color" content="#0a130e">
     <title>Haruna Hamidu Kwairanga | Attendance, Compliance and Digital Innovation</title>
-    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="icon" type="image/png" href="img/favicon.png?v=749fa18175cb">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles.css?v=fdf62fc06ffc">
+    <script>
+    try {
+      if (!sessionStorage.getItem('haruna:refresh-v2')) {
+        for (const store of [localStorage, sessionStorage])
+          for (const key of Object.keys(store)) if (key.startsWith('haruna:')) store.removeItem(key);
+        for (const pair of document.cookie.split(';')) {
+          const name = pair.trim().split('=')[0];
+          document.cookie = name + '=; Max-Age=0; Path=/haruna/; Secure';
+          document.cookie = name + '=; Max-Age=0; Path=/haruna; Secure';
+        }
+        sessionStorage.setItem('haruna:refresh-v2','1');
+      }
+    } catch {}
+    </script>
 </head>
 <body>
     <div class="site-shell nav-shell">
@@ -62,10 +76,10 @@
                 </p>
                 <div class="hero-actions">
                     <a class="primary-btn" href="#work">View selected work <i class="fas fa-arrow-right"></i></a>
-                    <a class="ghost-btn" href="img/Haruna_Hamidu_Kwairanga_CV.pdf">Download CV <i class="fas fa-download"></i></a>
+                    <a class="ghost-btn" href="img/Haruna_Hamidu_Kwairanga_CV.pdf?v=119eeac27d85">Download CV <i class="fas fa-download"></i></a>
                 </div>
                 <div class="identity-chip" aria-label="Profile identification">
-                    <img src="img/haruna-identification.jpg" alt="Haruna Hamidu Kwairanga">
+                    <img src="img/haruna-identification.jpg?v=64d374b53e0a" alt="Haruna Hamidu Kwairanga">
                     <div>
                         <strong>Haruna Hamidu Kwairanga</strong>
                         <span>Founder and CEO, Sahab Technology Integrated Limited</span>
@@ -347,6 +361,6 @@
         </footer>
     </div>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=008cd6e07d4e"></script>
 </body>
 </html>
